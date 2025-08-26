@@ -1,13 +1,13 @@
 # 📑 Company Knowledge Assistant
 
-An AI-powered chatbot built with **Streamlit** + **LangChain** + **SQLite**.  
-It loads company documents (PDFs/HTML/FAQs) into a vector database and answers user queries with memory.
+An AI-powered chatbot built with **Streamlit** + **LangChain** + **ChromaDB**.  
+It loads company documents (PDFs/FAQs) into a vector database and answers user queries with memory.
 
 ## 🚀 Features
-- Sidebar with chat history & clear button
-- Vector database storage (SQLite + Chroma)
+- Sidebar with clear button
+- Vector database storage (ChromaDB)
 - ChatGPT-like interface using Streamlit
-- PDF, FAQ, and website data ingestion
+- PDF data ingestion
 
 ## 🛠️ Installation
 ```bash
